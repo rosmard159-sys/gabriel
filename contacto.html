@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto · Lo que no te atreviste a decir</title>
+  <meta name="description" content="Deja tu nombre y una nota.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="index.html">Lo que no te atreviste a decir</a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="index.html">Inicio</a>
+      <a href="que-pasa.html">Qué pasa</a>
+      <a href="por-que-duele.html">Por qué duele</a>
+      <a href="lo-que-pensamos.html">Lo que pensamos</a>
+      <a href="dar-el-paso.html">Dar el paso</a>
+      <a href="si-te-dicen-no.html">Si te dicen no</a>
+      <a href="esperanza.html">Esperanza</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" style="--foto: url('img/p-contacto.jpg')">
+    <div class="hero__texto">
+      <h1>Déjame una nota</h1>
+      <p>Tu nombre y unas palabras. Eso es todo lo que hace falta.</p>
+
+    </div>
+  </section>
+
+  <main class="contenido">
+    <p class="intro" style="text-align:center;margin-left:auto;margin-right:auto">Si quieres contarme algo, dejar un mensaje a quien lo necesite o simplemente decir “yo también”, este espacio es tuyo.</p>
+
+    <form class="formulario" id="form-contacto" novalidate>
+      <label for="nombre">Tu nombre</label>
+      <input id="nombre" name="nombre" type="text" maxlength="60" required autocomplete="given-name" placeholder="Cómo te llamas">
+
+      <label for="nota">Tu nota</label>
+      <textarea id="nota" name="nota" maxlength="500" required placeholder="Escribe lo que quieras compartir"></textarea>
+      <div class="contador" id="contador" aria-hidden="true">0 / 500</div>
+
+      <button class="boton" type="submit">Enviar mi nota</button>
+      <p class="estado" id="estado" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="pie">
+    <p>Escrito con cariño por Gabriel. Si algo de aquí te sonó, no estás solo ni sola.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
